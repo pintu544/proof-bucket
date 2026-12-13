@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pintu Kumar — Proof of Work</title>
+<meta name="description" content="Live builds, a hackathon win, and shipped AI products by Pintu Kumar, full-stack developer in Mumbai. Every card links to something you can open and try.">
+<meta property="og:title" content="Pintu Kumar — Proof of Work">
+<meta property="og:description" content="Don't take my word for it. Open the builds.">
+<style>
+:root{--bg:#0e0f0c;--panel:#171913;--line:#2b2e24;--ink:#f2f0e6;--mut:#a8a795;--acc:#ffb224;--acc2:#8fd14f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:28px 20px 64px}
+nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mut);font-size:14px}
+nav a{text-decoration:none}nav a:hover{color:var(--acc)}
+h1{font-size:clamp(40px,7vw,76px);line-height:.98;letter-spacing:-.03em;margin:56px 0 14px}
+h1 em{color:var(--acc);font-style:normal}.lede{font-size:clamp(18px,2.4vw,23px);color:var(--mut);max-width:720px;margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0}
+.stat{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:14px 18px;flex:1 1 150px}
+.stat b{display:block;font-size:26px}.stat span{color:var(--mut);font-size:13px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 44px}
+.btn{display:inline-block;padding:11px 18px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;background:transparent;color:var(--ink);cursor:pointer;font-size:15px}
+.btn.primary{background:var(--acc);color:#171300;border-color:var(--acc)}.btn:hover{border-color:var(--acc)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:#111;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card:hover{border-color:#4a4e3c}.tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#171300;background:var(--acc2);padding:3px 10px;border-radius:999px}
+.tag.win{background:var(--acc)}.card h2{margin:0;font-size:24px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--mut);flex:1}.proof{font-size:14px;color:var(--ink);border-top:1px dashed var(--line);padding-top:10px}
+.links{display:flex;gap:14px;flex-wrap:wrap}.links a{color:var(--acc);text-decoration:none;font-weight:600;font-size:15px}.links a:hover{text-decoration:underline}
+[hidden]{display:none!important}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:24px;color:var(--mut)}
+footer b{color:var(--ink)}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.stat{min-width:calc(50% - 7px)}}
+</style></head><body><div class="wrap">
+<nav><span><b style="color:var(--ink)">Pintu Kumar</b> · Full-stack developer · Mumbai</span>
+<span><a href="https://github.com/pintu544">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/pintukumar12/">LinkedIn</a> &nbsp; <a href="https://pintukr.in">Portfolio</a></span></nav>
+
+<h1>Don't take my word for it.<br><em>Open the builds.</em></h1>
+<p class="lede">I'm Pintu — 3.5 years building web products with React, TypeScript, Node and Python. Below is proof, not promises: a hackathon win, live AI tools, games people can play, and the code behind them. Every card opens something real.</p>
+
+<div class="stats">
+<div class="stat"><b>1</b><span>hackathon win (eGain)</span></div>
+<div class="stat"><b>14</b><span>live, linked builds below</span></div>
+<div class="stat"><b>3.5 yrs</b><span>full-stack experience</span></div>
+<div class="stat"><b>200+</b><span>automated tests across these builds</span></div>
+</div>
+
+<div class="cta">
+<a class="btn primary" href="mailto:pksharmagh4@gmail.com">Email me</a>
+<a class="btn" href="https://drive.google.com/file/d/1ZiNEgeE7038a4815wQosh7-aEIdzkUlz/view?usp=drivesdk">CV</a>
+<button class="btn" id="copy" type="button">Copy this page's link</button>
+</div>
+
+<div class="filters" role="group" aria-label="Filter proof">
+<button class="chip" data-f="all" aria-pressed="true">All</button>
+<button class="chip" data-f="ai" aria-pressed="false">AI agents &amp; tools</button>
+<button class="chip" data-f="india" aria-pressed="false">Built for India</button>
+<button class="chip" data-f="games" aria-pressed="false">Games</button>
+<button class="chip" data-f="data" aria-pressed="false">Data &amp; chains</button>
+</div>
+
+<main class="grid" id="grid"></main>
+
+<footer><b>Hiring or building something?</b> I do full-stack product work — React/Next.js front ends, Node/Python APIs, AI features that ship with tests and honest fallbacks. Fastest way to reach me: <a href="mailto:pksharmagh4@gmail.com" style="color:var(--acc)">pksharmagh4@gmail.com</a>. Labels on this page are exact: “Winner” means won, “Submitted” means entered and awaiting results, “Live” means you can open it right now.</footer>
+</div>
+<script>
+const P=[
+{t:"MailMate",tag:"Winner · eGain",win:1,cat:"ai",d:"Enterprise AI support agent for an email platform, built on eGain Agentic Studio — with a live SPF/DNS Doctor diagnostic and a human-escalation workflow.",proof:"Won a production-version eGain AI Agent for 1 year in Devpost's eGain hackathon.",l:[["Devpost entry","https://devpost.com/software/mailmate-qg8pul"],["Demo video","https://youtu.be/7_50-EokGNM"]]},
+{t:"PasteBench",tag:"Live · Dev tool",cat:"ai",d:"Paste anything — JSON, JWT, cron, CSV, colour, URL, .env — and it detects the type and assembles the right tool instantly. 100% local, zero dependencies.",proof:"29/29 tests. JWT signatures honestly labelled “not verified”.",l:[["Try it","https://pintu544.github.io/pastebench/"],["Code","https://github.com/pintu544/pastebench"]]},
+{t:"ClaimCheck",tag:"Live · AI agents",cat:"ai",d:"One claim in, three independent checker agents gather evidence, a cross-examiner writes one cited briefing — disagreements shown, never guessed.",proof:"31/31 tests. Built for the Cognizant Open Agentic Web challenge.",l:[["Try it","https://claimcheck-khaki.vercel.app"],["Code","https://github.com/pintu544/claimcheck"]]},
+{t:"ShipCheck",tag:"Live · HackOdisha",cat:"ai",d:"Paste a demo URL before you submit — it checks the link actually loads, isn't login-walled, and is judge-ready, with a clear READY / NOT READY verdict.",proof:"22/22 tests; its own demo scores READY 6/6.",l:[["Try it","https://shipcheck-hackodisha.vercel.app"],["Devfolio","https://devfolio.co/projects/shipcheck-369e"]]},
+{t:"HandoverCheck",tag:"Submitted · Codegeist",cat:"ai",d:"Atlassian Forge app that finds who actually knows a Jira issue — related-issue evidence, team affinity, honest completeness — plus a Rovo agent sharing the same backend.",proof:"62/62 tests, live in Jira + Confluence, production v2.1.0.",l:[["Devpost entry","https://devpost.com/software/handovercheck"],["Code","https://github.com/pintu544/handovercheck"]]},
+{t:"PehlaMinute",tag:"Live · Road safety",cat:"india",d:"Hindi-first crash response for two-wheeler riders: detection, 15-second voice cancel, alert packet, responder dashboard, bystander QR first-aid, offline SMS fallback.",proof:"71/71 tests. Synthetic traces only — labelled as such in the app.",l:[["Try it","https://pehlaminute.azurewebsites.net"],["Code","https://github.com/pintu544/pehlaminute"]]},
+{t:"GiftSleuth",tag:"Live · Consumer AI",cat:"ai",d:"Christmas gift finder with a multi-provider AI chain and a curated fallback, so the first visitor on a cold start still gets a relevant answer.",proof:"18/18 tests; launched publicly on X and Threads.",l:[["Try it","https://giftsleuth-pintu.azurewebsites.net"],["Code","https://github.com/pintu544/giftsleuth"]]},
+{t:"ShelfCheck",tag:"Live · Robotics sim",cat:"ai india",d:"A simulated warehouse arm audits shelves against inventory records, with a dashboard that shows both the headline accuracy and the detector's known weakness.",proof:"75/75 cartons across 5 seeded layouts after a redesign (was 20%).",l:[["Dashboard","https://shelfcheck-sooty.vercel.app"],["Code","https://github.com/pintu544/shelfcheck"]]},
+{t:"Echo Circuit",tag:"Published · OpenGame",cat:"games",d:"Arena shooter where you are your own reinforcements — every 12 seconds an echo replays your recorded route, aim and shots. 10 waves, boss phases, voiced announcer.",proof:"Published in OpenGame Jam #1, Shooter & survival + ElevenLabs tracks.",l:[["Play it","https://opengame.io/g/nzs6eayq29"]]},
+{t:"Monsoon GP",tag:"Published · OpenGame",cat:"games india",d:"Rickshaw racing through monsoon Mumbai — drift-boost, flooded streets, 7 AI rivals, championship, and split-screen 2-player hot-seat. Hinglish commentary included.",proof:"15/15 tests; also rebuilt as a public 3D Unity version on NimbleFox.",l:[["Play it","https://opengame.io/g/ehtbqk7rzx"],["3D version","https://nimblefox.ai/g/2QuVRD0mZP?v=2"]]},
+{t:"LongTail Risk Radar",tag:"Live · CoinGecko",cat:"data",d:"Solana liquidity risk scored 0–100 live from trending and new pools — factor breakdowns, reserve-depth cohorts, alerts, watchlist, copyable Markdown reports.",proof:"Verified against CoinGecko Analyst API (HTTP 200); sample data always labelled.",l:[["Try it","https://coingecko-longtail.vercel.app"],["Code","https://github.com/pintu544/coingecko-longtail"]]},
+{t:"VestPay",tag:"Live · Cardano",cat:"data",d:"Payroll streaming on Cardano using ContractsLibrary linear vesting — schedule, lock, and claim flows verified end-to-end on preprod.",proof:"38 app tests + 10/10 Aiken contract tests.",l:[["Try it","https://vestpay-devx.vercel.app"],["Code","https://github.com/pintu544/devx-2026"]]},
+{t:"PartitionLab",tag:"Live · QNX",cat:"data",d:"Design-time model for QNX Neutrino adaptive partitioning — visualise CPU budgets and partitions before they bite you in production.",proof:"Submitted to the QNX hackathon with tutorial and voiced demo.",l:[["Try it","https://partitionlab-qnx.azurewebsites.net"],["Devpost","https://devpost.com/software/partitionlab-for-qnx"]]},
+{t:"Skyward Draft",tag:"Live · Event game",cat:"games",d:"90-second booth sky-runner with draft-your-power-up choices, attract mode, daily-seed fair leaderboard, colourblind-safe palette and reduced-motion support.",proof:"20/20 tests, CI green, MIT-licensed public repo.",l:[["Play it","https://pintu544.github.io/skyward-draft/"],["Code","https://github.com/pintu544/skyward-draft"]]}
+];
+const grid=document.getElementById('grid');
+for(const p of P){
+ const c=document.createElement('article');c.className='card';c.dataset.cat=p.cat;
+ const tag=document.createElement('span');tag.className='tag'+(p.win?' win':'');tag.textContent=p.tag;
+ const h=document.createElement('h2');h.textContent=p.t;
+ const d=document.createElement('p');d.textContent=p.d;
+ const pr=document.createElement('div');pr.className='proof';pr.textContent=p.proof;
+ const links=document.createElement('div');links.className='links';
+ for(const [label,url] of p.l){const a=document.createElement('a');a.href=url;a.textContent=label+' ↗';a.target='_blank';a.rel='noopener';links.append(a);}
+ c.append(tag,h,d,pr,links);grid.append(c);
+}
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+ document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));
+ ch.setAttribute('aria-pressed','true');
+ const f=ch.dataset.f;
+ document.querySelectorAll('.card').forEach(c=>c.hidden=f!=='all'&&!c.dataset.cat.split(' ').includes(f));
+}));
+document.getElementById('copy').addEventListener('click',async e=>{
+ try{await navigator.clipboard.writeText(location.href);e.target.textContent='Link copied ✓';}
+ catch{e.target.textContent=location.href;}
+ setTimeout(()=>e.target.textContent="Copy this page's link",2500);
+});
+</script></body></html>
